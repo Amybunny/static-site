@@ -4,6 +4,8 @@
   "compatibility_date": "2026-10-30",
   "vars":{
     "ACCESS_TEAM_DOMAIN":"",
-    "ACCESS_AUD":""
+    "ACCESS_AUD":"",
+    "APP_ID":"6162405",
+    "INSTALLATION_ID":"191538201",
   }
 }
